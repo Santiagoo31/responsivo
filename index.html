@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página adaptativa con menú</title>
+  <link rel="stylesheet" href="responsivo.css">
+</head>
+<body>
+  <header>
+    <h1>Mi sitio adaptativo</h1>
+    <nav class="menu">
+      <ul>
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Servicios</a></li>
+        <li><a href="#">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <p>Prueba ajustar el tamaño de la ventana para ver cómo cambia el menú.</p>
+  </main>
+  <main class="container">
+    <section class="galeria">
+      <article class="card">
+        <img src="imagenes/17_Artwork.webp" alt="Androide 17">
+        <h3 class="card__title">Androide 17</h3>
+      </article>
+      <article class="card">
+        <img src="imagenes/Androide_16.webp" alt="Androide 16">
+        <h3 class="card__title">Androide 16</h3>
+      </article>
+      <article class="card">
+        <img src="imagenes/Kibito_Artwork.webp" alt="Kibito">
+        <h3 class="card__title">Kibito</h3>
+      </article>
+      <article class="card">
+        <img src="imagenes/Trunks_Buu_Artwork.webp" alt="Trunks">
+        <h3 class="card__title">Trunks</h3>
+      </article>
+    </section>
+  </main>
+  <header>
+  <h1>Mi sitio adaptativo</h1>
+  </header>
+  <section class="galeria">
+    <article class="card">
+      <h3>Tarjeta 1</h3>
+      <p>Tarjeta</p>
+    </article>
+    <article class="card">
+      <h3>Tarjeta 2</h3>
+      <p>Tarjeta</p>
+    </article>
+    <article class="card">
+      <h3>Tarjeta 3</h3>
+      <p>Tarjeta</p>
+    </article>
+  </section>
+  <section class="formulario">
+    <h2>Formulario de contacto</h2>
+    <form>
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre">
+      <label for="email">Correo:</label>
+      <input type="email" id="email" name="email">
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje"></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  <section class="hero">
+  <picture>
+    <source media="(min-width:1200px)" srcset="imagenes/landscapes-8155111_640.jpg">
+    <source media="(min-width:992px)" srcset="imagenes/dolomites-2179642_640.jpg">
+    <source media="(min-width:768px)" srcset="imagenes/houses-1602016_640.jpg">
+    <img src="imagenes/new-year-background-3625405_640.jpg" alt="Imagen adaptativa de fondo">
+  </picture>
+  <div class="banner">
+    <h2>Imagen distinta según el dispositivo</h2>
+    <p>Prueba cambiar el tamaño de la ventana.</p>
+  </div>
+</section>
+</body>
+</html>

@@ -1,0 +1,40 @@
+body {
+  background-color: lightgray;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+.caja {
+  background: rgb(255, 0, 72);
+  padding: 20px;
+  margin: 10px auto;
+  width: 400px;
+}
+
+@media (max-width: 1200px) {
+  body {
+    background-color: lightpink;
+  }
+  .caja {
+    width: 300px;
+  }
+}
+
+@media (max-width: 992px) {
+  body {
+    background-color: lightyellow;
+  }
+  .caja {
+    width: 200px;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    background-color: lightgreen;
+  }
+  .caja {
+    width: 100%;
+  }
+}
